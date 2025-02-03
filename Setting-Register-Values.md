@@ -76,3 +76,42 @@ Assumptions
 * DS (Differentiated Service): Assumed to be 0.
 
 Remaining unused bits are set to 0.
+
+# MAIR_EL1 Register Value
+
+MAIR Value: ```0x400440000000000```
+
+Binary:
+```
+val: 00000100 00000000 01000100 00000000 00000000 00000000 00000000 00000000
+```
+
+Each byte describes a different set of attributes, low byte is 0, high byte is 7.
+
+For device memory:
+0b0000dd00
+
+For normal memory:
+0bxxxxiiii
+
+where xxxx != 0 and iiii != 0
+
+x's refer to outer memory
+i's refer to inner memory
+
+Attr Index 7 (UART / all device pages for now)
+0x04 -- 0b00000100
+*non guarded and non reordering so good for printf (according to chatgpt)
+
+Attr Index 5 (Kernel Pages)
+0x44 -- 0b01000100
+* inner and outer non-cacheable
+
+
+
+
+
+
+
+
+
