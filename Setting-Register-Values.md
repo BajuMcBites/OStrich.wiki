@@ -79,7 +79,7 @@ Remaining unused bits are set to 0.
 
 # MAIR_EL1 Register Value
 
-MAIR Value: ```0x400440000000000```
+MAIR Value: ```0x0400440000000000```
 
 Binary:
 ```
