@@ -99,11 +99,11 @@ where xxxx != 0 and iiii != 0
 x's refer to outer memory
 i's refer to inner memory
 
-##Attr Index 7 (UART / all device pages for now)
+## Attr Index 7 (UART / all device pages for now)
 0x04 -- 0b00000100
 *non guarded and non reordering so good for printf (according to chatgpt)
 
-##Attr Index 5 (Kernel Pages)
+## Attr Index 5 (Kernel Pages)
 0x44 -- 0b01000100
 * inner and outer non-cacheable
 
