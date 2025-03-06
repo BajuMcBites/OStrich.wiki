@@ -6,11 +6,13 @@ ramfs_file[number_of_files]
 files_data_bytes
 
 ## ramfs file struct
+```
 struct ramfs_file {
     name - char[16];
     size_of_file - long
     offset_from_start (start being the end of the last file_struct)
 }
+```
 
 ## Kernel interface
 int get_ramfs_index(char* file_name);
